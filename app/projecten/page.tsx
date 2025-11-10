@@ -171,7 +171,7 @@ export default function ProjectenPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto mb-6 sm:mb-8">
             <div className="sm:col-span-2 lg:col-span-1 animate-fade-in-left">
-              <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3 sm:mb-4 font-heading">BeautifulRims</h3>
+              <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3 sm:mb-4 font-heading">AlphaRims</h3>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                 Your reliable partner for all wheel services. With years of experience and craftsmanship, we ensure your
                 wheels look like new again.
@@ -198,7 +198,7 @@ export default function ProjectenPage() {
                 ))}
                 <li>
                   <a
-                    href="https://www.marktplaats.nl/u/beautifulrims/47376108/"
+                    href="https://www.marktplaats.nl/u/AlphaRims/47376108/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm sm:text-base text-muted-foreground hover:text-primary transition-colors duration-300"
@@ -225,10 +225,10 @@ export default function ProjectenPage() {
                   <span className="font-semibold text-foreground">Email:</span>
                   <br />
                   <a
-                    href="mailto:beautifulrims@outlook.com"
+                    href="mailto:AlphaRims@outlook.com"
                     className="hover:text-primary transition-colors break-all duration-300"
                   >
-                    beautifulrims@outlook.com
+                    AlphaRims@outlook.com
                   </a>
                 </p>
               </div>
@@ -236,7 +236,7 @@ export default function ProjectenPage() {
           </div>
 
           <div className="border-t border-border pt-6 sm:pt-8 text-center text-xs sm:text-sm text-muted-foreground">
-            <p>&copy; {new Date().getFullYear()} BeautifulRims. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} AlphaRims. All rights reserved.</p>
           </div>
         </div>
       </footer>

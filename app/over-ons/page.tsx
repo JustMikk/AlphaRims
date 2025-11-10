@@ -70,7 +70,7 @@ export default function OverOnsPage() {
 
         <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-foreground mb-4 sm:mb-6 text-balance animate-fade-in-up font-heading">
-            About BeautifulRims
+            About AlphaRims
           </h1>
           <p className="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto text-balance leading-relaxed animate-fade-in-up [animation-delay:100ms] px-4">
             Your specialist in wheel service with a passion for perfection
@@ -87,7 +87,7 @@ export default function OverOnsPage() {
                 <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-4 sm:mb-6 font-heading">Our Story</h2>
                 <div className="space-y-3 sm:space-y-4 text-sm sm:text-base text-muted-foreground leading-relaxed">
                   <p className="group hover:text-primary transition-colors cursor-default">
-                    BeautifulRims was born from a passion for cars and an eye for detail. What started as a small
+                    AlphaRims was born from a passion for cars and an eye for detail. What started as a small
                     business has grown into a specialized company in wheel service, where quality and craftsmanship come
                     first.
                   </p>
@@ -102,7 +102,7 @@ export default function OverOnsPage() {
                     our customers the highest quality.
                   </p>
                   <p className="group hover:text-primary transition-colors cursor-default">
-                    At BeautifulRims it's not just about wheels, but about the complete experience. From the first
+                    At AlphaRims it's not just about wheels, but about the complete experience. From the first
                     contact to delivery, we provide personal and professional service. Your satisfaction is our greatest
                     motivation.
                   </p>
@@ -150,7 +150,7 @@ export default function OverOnsPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground text-center mb-8 sm:mb-12 animate-fade-in-up font-heading">
-              Why BeautifulRims?
+              Why AlphaRims?
             </h2>
             <div className="grid sm:grid-cols-2 gap-4 sm:gap-6">
               {whyUs.map((item, index) => (
@@ -206,7 +206,7 @@ export default function OverOnsPage() {
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto mb-6 sm:mb-8">
             <div className="sm:col-span-2 lg:col-span-1 animate-fade-in-left">
-              <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3 sm:mb-4 font-heading">BeautifulRims</h3>
+              <h3 className="text-xl sm:text-2xl font-bold text-foreground mb-3 sm:mb-4 font-heading">AlphaRims</h3>
               <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                 Your reliable partner for all wheel services. With years of experience and craftsmanship, we ensure your
                 wheels look like new again.
@@ -233,7 +233,7 @@ export default function OverOnsPage() {
                 ))}
                 <li>
                   <a
-                    href="https://www.marktplaats.nl/u/beautifulrims/47376108/"
+                    href="https://www.marktplaats.nl/u/AlphaRims/47376108/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-sm sm:text-base text-muted-foreground hover:text-primary transition-colors duration-300"
@@ -260,10 +260,10 @@ export default function OverOnsPage() {
                   <span className="font-semibold text-foreground">Email:</span>
                   <br />
                   <a
-                    href="mailto:beautifulrims@outlook.com"
+                    href="mailto:AlphaRims@outlook.com"
                     className="hover:text-primary transition-colors break-all duration-300"
                   >
-                    beautifulrims@outlook.com
+                    AlphaRims@outlook.com
                   </a>
                 </p>
               </div>
@@ -271,7 +271,7 @@ export default function OverOnsPage() {
           </div>
 
           <div className="border-t border-border pt-6 sm:pt-8 text-center text-xs sm:text-sm text-muted-foreground">
-            <p>&copy; {new Date().getFullYear()} BeautifulRims. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} AlphaRims. All rights reserved.</p>
           </div>
         </div>
       </footer>

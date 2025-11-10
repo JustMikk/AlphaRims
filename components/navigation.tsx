@@ -1,50 +1,70 @@
-"use client"
+"use client";
 
-import { useState, useEffect } from "react"
-import { Button } from "@/components/ui/button"
-import Link from "next/link"
-import { Menu, X } from "lucide-react"
+import { useState, useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import Image from "next/image";
 
 export function Navigation() {
-  const [isScrolled, setIsScrolled] = useState(false)
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 10)
-    }
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
+      setIsScrolled(window.scrollY > 10);
+    };
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   const closeMobileMenu = () => {
-    setIsMobileMenuOpen(false)
-  }
+    setIsMobileMenuOpen(false);
+  };
 
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-secondary/95 backdrop-blur-sm shadow-lg" : "bg-transparent"
+        isScrolled
+          ? "bg-secondary/95 backdrop-blur-sm shadow-lg"
+          : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link href="/" className="text-2xl font-bold text-foreground">
-            BeautifulRims
+            <Image
+              src="/logo-no-bg.png"
+              alt="AlphaRims"
+              width={200}
+              height={200}
+            />
           </Link>
 
           <div className="hidden md:flex items-center gap-8">
-            <Link href="/diensten" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link
+              href="/diensten"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
               Services
             </Link>
-            <Link href="/projecten" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link
+              href="/projecten"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
               Projects
             </Link>
-            <Link href="/over-ons" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link
+              href="/over-ons"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
               About Us
             </Link>
-            <Link href="/contact" className="text-muted-foreground hover:text-foreground transition-colors">
+            <Link
+              href="/contact"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+            >
               Contact
             </Link>
           </div>
@@ -55,11 +75,18 @@ export function Navigation() {
               variant="outline"
               className="hidden sm:inline-flex border-border text-foreground hover:bg-card bg-transparent"
             >
-              <a href="https://www.marktplaats.nl/u/beautifulrims/47376108/" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.marktplaats.nl/u/AlphaRims/47376108/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 View Marketplace
               </a>
             </Button>
-            <Button asChild className="hidden sm:inline-flex bg-primary hover:bg-primary/90 text-primary-foreground">
+            <Button
+              asChild
+              className="hidden sm:inline-flex bg-primary hover:bg-primary/90 text-primary-foreground"
+            >
               <Link href="/offerte">Request Quote</Link>
             </Button>
 
@@ -75,7 +102,10 @@ export function Navigation() {
       </div>
 
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 bg-black/50 backdrop-blur-sm md:hidden" onClick={closeMobileMenu} />
+        <div
+          className="fixed inset-0 bg-black/50 backdrop-blur-sm md:hidden"
+          onClick={closeMobileMenu}
+        />
       )}
 
       <div
@@ -119,11 +149,18 @@ export function Navigation() {
               variant="outline"
               className="w-full border-border text-foreground hover:bg-card bg-transparent"
             >
-              <a href="https://www.marktplaats.nl/u/beautifulrims/47376108/" target="_blank" rel="noopener noreferrer">
+              <a
+                href="https://www.marktplaats.nl/u/AlphaRims/47376108/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 View Marketplace
               </a>
             </Button>
-            <Button asChild className="w-full bg-primary hover:bg-primary/90 text-primary-foreground">
+            <Button
+              asChild
+              className="w-full bg-primary hover:bg-primary/90 text-primary-foreground"
+            >
               <Link href="/offerte" onClick={closeMobileMenu}>
                 Request Quote
               </Link>
@@ -132,5 +169,5 @@ export function Navigation() {
         </div>
       </div>
     </nav>
-  )
+  );
 }
